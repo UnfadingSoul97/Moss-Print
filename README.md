@@ -23,7 +23,7 @@ Even though prices have gone up I hope to be optimistic in this Jounrey.
 <img width="1068" height="795" alt="image" src="https://github.com/user-attachments/assets/c58f0126-2c0e-4ebd-b307-e32646ac75c0" />
 <img width="1305" height="515" alt="image" src="https://github.com/user-attachments/assets/d48a32c5-b45c-49ea-99c7-c79af4c8d344" />
 
-## Comments On the Experience ##
+## Comments On the Experience 💬 ##
 It was Not as hard as the first time But did eat up a lot of time and i was kinda of Bored by the end but found the motivation to finish this :)
 
 
