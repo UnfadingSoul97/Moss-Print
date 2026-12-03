@@ -4,7 +4,8 @@ Has a print Area of around 460mmx460mmx530mm
 It is My second 3d printer Design.
 This was Originaly Inspried by a fellow Stardancers Creation then due to some issues made its way to Fabricate.
 Now its more Polished and Working Parts are in order and hope to fit in the budget.
-Even though prices have gone up I hope to be optimistic in this Jounrey.
+Even though prices have gone up I hope to be optimistic in this Journey.
+https://cad.onshape.com/documents/eb3743b55cc6f3bb9ab4c5c7/w/50348f760dd38943c859cae2/e/5289cea2b9ec5bfcc319e3cd?renderMode=0&uiState=6b11c9d57240a714f27d5328
 
 ## Features ⭐ ##
 - Uses Klipper As the Programming Language
